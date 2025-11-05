@@ -1,0 +1,10 @@
+C:\Users\xettr\Downloads\Elevator_Application\Elevator_Application\bin\Debug\Elevator_Application.exe.config
+C:\Users\xettr\Downloads\Elevator_Application\Elevator_Application\bin\Debug\Elevator_Application.exe
+C:\Users\xettr\Downloads\Elevator_Application\Elevator_Application\bin\Debug\Elevator_Application.pdb
+C:\Users\xettr\Downloads\Elevator_Application\Elevator_Application\obj\Debug\Elevator_Application.csproj.AssemblyReference.cache
+C:\Users\xettr\Downloads\Elevator_Application\Elevator_Application\obj\Debug\Elevator_Application.Properties.Resources.resources
+C:\Users\xettr\Downloads\Elevator_Application\Elevator_Application\obj\Debug\Elevator_Application.csproj.GenerateResource.cache
+C:\Users\xettr\Downloads\Elevator_Application\Elevator_Application\obj\Debug\Elevator_Application.csproj.CoreCompileInputs.cache
+C:\Users\xettr\Downloads\Elevator_Application\Elevator_Application\obj\Debug\Elevator_Application.exe
+C:\Users\xettr\Downloads\Elevator_Application\Elevator_Application\obj\Debug\Elevator_Application.pdb
+C:\Users\xettr\Downloads\Elevator_Application\Elevator_Application\obj\Debug\Elevator_Application.exe.config

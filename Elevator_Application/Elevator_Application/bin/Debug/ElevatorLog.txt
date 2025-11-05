@@ -1,0 +1,335 @@
+Elevator Event Log
+==================
+Format: Timestamp | EventType | Description | Floor | State
+==================
+
+2025-11-04 08:22:12 | StateChange | Elevator initialized | Floor 1 | Idle
+2025-11-04 08:22:20 | ButtonPress | Call Floor 2 button pressed | Floor 1 | Idle
+2025-11-04 08:22:20 | StateChange | State changed from Idle to MovingUp | Floor 1 | MovingUp
+2025-11-04 08:22:20 | Movement | Elevator moving up | Floor 1 | MovingUp
+2025-11-04 08:22:21 | StateChange | State changed from MovingUp to Idle | Floor 2 | Idle
+2025-11-04 08:22:21 | StateChange | Elevator is idle | Floor 2 | Idle
+2025-11-04 08:22:21 | StateChange | State changed from Idle to DoorOpen | Floor 2 | DoorOpen
+2025-11-04 08:22:21 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 08:22:22 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 08:22:25 | ButtonPress | Outside Floor 1 Call Down button pressed | Floor 1 | DoorOpen
+2025-11-04 08:22:25 | StateChange | State changed from DoorOpen to MovingDown | Floor 2 | MovingDown
+2025-11-04 08:22:25 | Movement | Elevator moving down | Floor 2 | MovingDown
+2025-11-04 08:22:25 | DoorAction | Doors closed | Floor 2 | Idle
+2025-11-04 08:22:25 | StateChange | State changed from MovingDown to Idle | Floor 1 | Idle
+2025-11-04 08:22:25 | StateChange | Elevator is idle | Floor 1 | Idle
+2025-11-04 08:22:25 | StateChange | State changed from Idle to DoorOpen | Floor 1 | DoorOpen
+2025-11-04 08:22:25 | DoorAction | Doors opened | Floor 1 | DoorOpen
+2025-11-04 08:22:26 | DoorAction | Doors opened | Floor 1 | DoorOpen
+2025-11-04 08:22:35 | ButtonPress | Inside Close button pressed | Floor 1 | DoorOpen
+2025-11-04 08:22:35 | StateChange | State changed from DoorOpen to Idle | Floor 1 | Idle
+2025-11-04 08:22:35 | StateChange | Elevator is idle | Floor 1 | Idle
+2025-11-04 08:22:36 | DoorAction | Doors closed | Floor 1 | Idle
+2025-11-04 08:22:52 | ButtonPress | Inside Open button pressed | Floor 1 | Idle
+2025-11-04 08:22:52 | StateChange | State changed from Idle to DoorOpen | Floor 1 | DoorOpen
+2025-11-04 08:22:52 | DoorAction | Doors opened | Floor 1 | DoorOpen
+2025-11-04 08:22:52 | DoorAction | Doors opened | Floor 1 | DoorOpen
+2025-11-04 08:22:53 | ButtonPress | Inside Close button pressed | Floor 1 | DoorOpen
+2025-11-04 08:22:53 | StateChange | State changed from DoorOpen to Idle | Floor 1 | Idle
+2025-11-04 08:22:53 | StateChange | Elevator is idle | Floor 1 | Idle
+2025-11-04 08:22:53 | DoorAction | Doors closed | Floor 1 | Idle
+2025-11-04 08:22:59 | ButtonPress | Outside Floor 2 Call Up button pressed | Floor 2 | Idle
+2025-11-04 08:22:59 | StateChange | State changed from Idle to MovingUp | Floor 1 | MovingUp
+2025-11-04 08:22:59 | Movement | Elevator moving up | Floor 1 | MovingUp
+2025-11-04 08:23:00 | StateChange | State changed from MovingUp to Idle | Floor 2 | Idle
+2025-11-04 08:23:00 | StateChange | Elevator is idle | Floor 2 | Idle
+2025-11-04 08:23:00 | StateChange | State changed from Idle to DoorOpen | Floor 2 | DoorOpen
+2025-11-04 08:23:00 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 08:23:00 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 08:23:15 | ButtonPress | Inside Close button pressed | Floor 2 | DoorOpen
+2025-11-04 08:23:15 | StateChange | State changed from DoorOpen to Idle | Floor 2 | Idle
+2025-11-04 08:23:15 | StateChange | Elevator is idle | Floor 2 | Idle
+2025-11-04 08:23:16 | DoorAction | Doors closed | Floor 2 | Idle
+2025-11-04 08:24:03 | ButtonPress | Inside Open button pressed | Floor 2 | Idle
+2025-11-04 08:24:03 | StateChange | State changed from Idle to DoorOpen | Floor 2 | DoorOpen
+2025-11-04 08:24:03 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 08:24:03 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 08:24:07 | ButtonPress | Outside Floor 1 Call Down button pressed | Floor 1 | DoorOpen
+2025-11-04 08:24:07 | StateChange | State changed from DoorOpen to MovingDown | Floor 2 | MovingDown
+2025-11-04 08:24:07 | Movement | Elevator moving down | Floor 2 | MovingDown
+2025-11-04 08:24:08 | DoorAction | Doors closed | Floor 2 | Idle
+2025-11-04 08:24:08 | StateChange | State changed from MovingDown to Idle | Floor 1 | Idle
+2025-11-04 08:24:08 | StateChange | Elevator is idle | Floor 1 | Idle
+2025-11-04 08:24:08 | StateChange | State changed from Idle to DoorOpen | Floor 1 | DoorOpen
+2025-11-04 08:24:08 | DoorAction | Doors opened | Floor 1 | DoorOpen
+2025-11-04 08:24:08 | DoorAction | Doors opened | Floor 1 | DoorOpen
+2025-11-04 08:35:51 | StateChange | Elevator initialized | Floor 1 | Idle
+2025-11-04 10:00:26 | StateChange | Elevator initialized | Floor 1 | Idle
+2025-11-04 10:00:36 | ButtonPress | Call Floor 2 button pressed | Floor 1 | Idle
+2025-11-04 10:00:36 | StateChange | State changed from Idle to MovingUp | Floor 1 | MovingUp
+2025-11-04 10:00:36 | Movement | Elevator moving up | Floor 1 | MovingUp
+2025-11-04 10:00:37 | StateChange | State changed from MovingUp to Idle | Floor 2 | Idle
+2025-11-04 10:00:37 | StateChange | Elevator is idle | Floor 2 | Idle
+2025-11-04 10:00:37 | StateChange | State changed from Idle to DoorOpen | Floor 2 | DoorOpen
+2025-11-04 10:00:37 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 10:00:38 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 10:00:45 | ButtonPress | Outside Floor 1 Call Down button pressed | Floor 1 | DoorOpen
+2025-11-04 10:00:45 | StateChange | State changed from DoorOpen to MovingDown | Floor 2 | MovingDown
+2025-11-04 10:00:45 | Movement | Elevator moving down | Floor 2 | MovingDown
+2025-11-04 10:00:46 | DoorAction | Doors closed | Floor 2 | Idle
+2025-11-04 10:00:46 | StateChange | State changed from MovingDown to Idle | Floor 1 | Idle
+2025-11-04 10:00:46 | StateChange | Elevator is idle | Floor 1 | Idle
+2025-11-04 10:00:46 | StateChange | State changed from Idle to DoorOpen | Floor 1 | DoorOpen
+2025-11-04 10:00:46 | DoorAction | Doors opened | Floor 1 | DoorOpen
+2025-11-04 10:00:46 | DoorAction | Doors opened | Floor 1 | DoorOpen
+2025-11-04 10:01:04 | ButtonPress | Inside Floor 1 button pressed | Floor 1 | DoorOpen
+2025-11-04 10:01:06 | ButtonPress | Inside Floor 2 button pressed | Floor 1 | DoorOpen
+2025-11-04 10:01:06 | StateChange | State changed from DoorOpen to MovingUp | Floor 1 | MovingUp
+2025-11-04 10:01:06 | Movement | Elevator moving up | Floor 1 | MovingUp
+2025-11-04 10:01:07 | DoorAction | Doors closed | Floor 1 | Idle
+2025-11-04 10:01:07 | StateChange | State changed from MovingUp to Idle | Floor 2 | Idle
+2025-11-04 10:01:07 | StateChange | Elevator is idle | Floor 2 | Idle
+2025-11-04 10:01:07 | StateChange | State changed from Idle to DoorOpen | Floor 2 | DoorOpen
+2025-11-04 10:01:07 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 10:01:08 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 10:01:19 | ButtonPress | Outside Floor 1 Call Down button pressed | Floor 1 | DoorOpen
+2025-11-04 10:01:19 | StateChange | State changed from DoorOpen to MovingDown | Floor 2 | MovingDown
+2025-11-04 10:01:19 | Movement | Elevator moving down | Floor 2 | MovingDown
+2025-11-04 10:01:20 | DoorAction | Doors closed | Floor 2 | Idle
+2025-11-04 10:01:20 | StateChange | State changed from MovingDown to Idle | Floor 1 | Idle
+2025-11-04 10:01:20 | StateChange | Elevator is idle | Floor 1 | Idle
+2025-11-04 10:01:20 | StateChange | State changed from Idle to DoorOpen | Floor 1 | DoorOpen
+2025-11-04 10:01:20 | DoorAction | Doors opened | Floor 1 | DoorOpen
+2025-11-04 10:01:21 | DoorAction | Doors opened | Floor 1 | DoorOpen
+2025-11-04 10:01:22 | ButtonPress | Outside Floor 2 Call Up button pressed | Floor 2 | DoorOpen
+2025-11-04 10:01:22 | StateChange | State changed from DoorOpen to MovingUp | Floor 1 | MovingUp
+2025-11-04 10:01:22 | Movement | Elevator moving up | Floor 1 | MovingUp
+2025-11-04 10:01:22 | DoorAction | Doors closed | Floor 1 | Idle
+2025-11-04 10:01:23 | StateChange | State changed from MovingUp to Idle | Floor 2 | Idle
+2025-11-04 10:01:23 | StateChange | Elevator is idle | Floor 2 | Idle
+2025-11-04 10:01:23 | StateChange | State changed from Idle to DoorOpen | Floor 2 | DoorOpen
+2025-11-04 10:01:23 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 10:01:23 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 10:04:18 | StateChange | Elevator initialized | Floor 1 | Idle
+2025-11-04 10:04:26 | ButtonPress | Outside Floor 2 Call Up button pressed | Floor 2 | Idle
+2025-11-04 10:04:26 | StateChange | State changed from Idle to MovingUp | Floor 1 | MovingUp
+2025-11-04 10:04:26 | Movement | Elevator moving up | Floor 1 | MovingUp
+2025-11-04 10:04:27 | StateChange | State changed from MovingUp to Idle | Floor 2 | Idle
+2025-11-04 10:04:27 | StateChange | Elevator is idle | Floor 2 | Idle
+2025-11-04 10:04:27 | StateChange | State changed from Idle to DoorOpen | Floor 2 | DoorOpen
+2025-11-04 10:04:27 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 10:04:27 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 10:07:32 | StateChange | Elevator initialized | Floor 1 | Idle
+2025-11-04 12:29:19 | StateChange | Elevator initialized | Floor 1 | Idle
+2025-11-04 20:47:36 | StateChange | Elevator initialized | Floor 1 | Idle
+2025-11-04 20:47:52 | ButtonPress | Outside Floor 2 Call Up button pressed | Floor 2 | Idle
+2025-11-04 20:47:52 | StateChange | State changed from Idle to MovingUp | Floor 1 | MovingUp
+2025-11-04 20:47:52 | Movement | Elevator moving up | Floor 1 | MovingUp
+2025-11-04 20:47:53 | StateChange | State changed from MovingUp to Idle | Floor 2 | Idle
+2025-11-04 20:47:53 | StateChange | Elevator is idle | Floor 2 | Idle
+2025-11-04 20:47:53 | StateChange | State changed from Idle to DoorOpen | Floor 2 | DoorOpen
+2025-11-04 20:47:53 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 20:47:53 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 20:48:02 | ButtonPress | Outside Floor 1 Call Down button pressed | Floor 1 | DoorOpen
+2025-11-04 20:48:02 | StateChange | State changed from DoorOpen to MovingDown | Floor 2 | MovingDown
+2025-11-04 20:48:02 | Movement | Elevator moving down | Floor 2 | MovingDown
+2025-11-04 20:48:02 | DoorAction | Doors closed | Floor 2 | Idle
+2025-11-04 20:48:02 | StateChange | State changed from MovingDown to Idle | Floor 1 | Idle
+2025-11-04 20:48:02 | StateChange | Elevator is idle | Floor 1 | Idle
+2025-11-04 20:48:02 | StateChange | State changed from Idle to DoorOpen | Floor 1 | DoorOpen
+2025-11-04 20:48:02 | DoorAction | Doors opened | Floor 1 | DoorOpen
+2025-11-04 20:48:03 | DoorAction | Doors opened | Floor 1 | DoorOpen
+2025-11-04 20:48:09 | ButtonPress | Inside Close button pressed | Floor 1 | DoorOpen
+2025-11-04 20:48:09 | StateChange | State changed from DoorOpen to Idle | Floor 1 | Idle
+2025-11-04 20:48:09 | StateChange | Elevator is idle | Floor 1 | Idle
+2025-11-04 20:48:09 | DoorAction | Doors closed | Floor 1 | Idle
+2025-11-04 20:48:11 | Alarm | Alarm button pressed | Floor 1 | Idle
+2025-11-04 20:48:16 | Help | Help button pressed | Floor 1 | Idle
+2025-11-04 21:02:45 | StateChange | Elevator initialized | Floor 1 | Idle
+2025-11-04 21:03:03 | ButtonPress | Outside Floor 2 Call Up button pressed | Floor 2 | Idle
+2025-11-04 21:03:03 | StateChange | State changed from Idle to MovingUp | Floor 1 | MovingUp
+2025-11-04 21:03:03 | Movement | Elevator moving up | Floor 1 | MovingUp
+2025-11-04 21:03:04 | StateChange | State changed from MovingUp to Idle | Floor 2 | Idle
+2025-11-04 21:03:04 | StateChange | Elevator is idle | Floor 2 | Idle
+2025-11-04 21:03:04 | StateChange | State changed from Idle to DoorOpen | Floor 2 | DoorOpen
+2025-11-04 21:03:04 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 21:03:05 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 21:03:09 | ButtonPress | Inside Close button pressed | Floor 2 | DoorOpen
+2025-11-04 21:03:09 | StateChange | State changed from DoorOpen to Idle | Floor 2 | Idle
+2025-11-04 21:03:09 | StateChange | Elevator is idle | Floor 2 | Idle
+2025-11-04 21:03:09 | DoorAction | Doors closed | Floor 2 | Idle
+2025-11-04 21:03:14 | ButtonPress | Outside Floor 1 Call Down button pressed | Floor 1 | Idle
+2025-11-04 21:03:14 | StateChange | State changed from Idle to MovingDown | Floor 2 | MovingDown
+2025-11-04 21:03:14 | Movement | Elevator moving down | Floor 2 | MovingDown
+2025-11-04 21:03:15 | StateChange | State changed from MovingDown to Idle | Floor 1 | Idle
+2025-11-04 21:03:15 | StateChange | Elevator is idle | Floor 1 | Idle
+2025-11-04 21:03:15 | StateChange | State changed from Idle to DoorOpen | Floor 1 | DoorOpen
+2025-11-04 21:03:15 | DoorAction | Doors opened | Floor 1 | DoorOpen
+2025-11-04 21:03:15 | DoorAction | Doors opened | Floor 1 | DoorOpen
+2025-11-04 21:03:19 | ButtonPress | Inside Close button pressed | Floor 1 | DoorOpen
+2025-11-04 21:03:19 | StateChange | State changed from DoorOpen to Idle | Floor 1 | Idle
+2025-11-04 21:03:19 | StateChange | Elevator is idle | Floor 1 | Idle
+2025-11-04 21:03:20 | DoorAction | Doors closed | Floor 1 | Idle
+2025-11-04 21:04:00 | ButtonPress | Outside Floor 2 Call Up button pressed | Floor 2 | Idle
+2025-11-04 21:04:00 | StateChange | State changed from Idle to MovingUp | Floor 1 | MovingUp
+2025-11-04 21:04:00 | Movement | Elevator moving up | Floor 1 | MovingUp
+2025-11-04 21:04:00 | StateChange | State changed from MovingUp to Idle | Floor 2 | Idle
+2025-11-04 21:04:00 | StateChange | Elevator is idle | Floor 2 | Idle
+2025-11-04 21:04:00 | StateChange | State changed from Idle to DoorOpen | Floor 2 | DoorOpen
+2025-11-04 21:04:00 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 21:04:01 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 21:11:32 | StateChange | Elevator initialized | Floor 1 | Idle
+2025-11-04 21:11:41 | ButtonPress | Outside Floor 1 Call Down button pressed | Floor 1 | Idle
+2025-11-04 21:11:43 | ButtonPress | Outside Floor 2 Call Up button pressed | Floor 2 | Idle
+2025-11-04 21:11:43 | StateChange | State changed from Idle to MovingUp | Floor 1 | MovingUp
+2025-11-04 21:11:43 | Movement | Elevator moving up | Floor 1 | MovingUp
+2025-11-04 21:11:45 | StateChange | State changed from MovingUp to Idle | Floor 2 | Idle
+2025-11-04 21:11:45 | StateChange | Elevator is idle | Floor 2 | Idle
+2025-11-04 21:11:45 | StateChange | State changed from Idle to DoorOpen | Floor 2 | DoorOpen
+2025-11-04 21:11:45 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 21:11:45 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 21:11:50 | ButtonPress | Outside Floor 1 Call Down button pressed | Floor 1 | DoorOpen
+2025-11-04 21:11:51 | DoorAction | Doors closed | Floor 2 | Idle
+2025-11-04 21:11:52 | StateChange | State changed from DoorOpen to Idle | Floor 1 | Idle
+2025-11-04 21:11:52 | StateChange | Elevator is idle | Floor 1 | Idle
+2025-11-04 21:11:52 | StateChange | State changed from Idle to DoorOpen | Floor 1 | DoorOpen
+2025-11-04 21:11:52 | DoorAction | Doors opened | Floor 1 | DoorOpen
+2025-11-04 21:11:53 | DoorAction | Doors opened | Floor 1 | DoorOpen
+2025-11-04 21:12:00 | ButtonPress | Outside Floor 2 Call Up button pressed | Floor 2 | DoorOpen
+2025-11-04 21:12:01 | DoorAction | Doors closed | Floor 1 | Idle
+2025-11-04 21:12:03 | StateChange | State changed from DoorOpen to Idle | Floor 2 | Idle
+2025-11-04 21:12:03 | StateChange | Elevator is idle | Floor 2 | Idle
+2025-11-04 21:12:03 | StateChange | State changed from Idle to DoorOpen | Floor 2 | DoorOpen
+2025-11-04 21:12:03 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 21:12:03 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 21:19:54 | StateChange | Elevator initialized | Floor 1 | Idle
+2025-11-04 21:20:01 | ButtonPress | Outside Floor 2 Call Up button pressed | Floor 2 | Idle
+2025-11-04 21:20:01 | StateChange | State changed from Idle to MovingUp | Floor 1 | MovingUp
+2025-11-04 21:20:01 | Movement | Elevator moving up | Floor 1 | MovingUp
+2025-11-04 21:20:03 | StateChange | State changed from MovingUp to Idle | Floor 2 | Idle
+2025-11-04 21:20:03 | StateChange | Elevator is idle | Floor 2 | Idle
+2025-11-04 21:20:03 | StateChange | State changed from Idle to DoorOpen | Floor 2 | DoorOpen
+2025-11-04 21:20:03 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 21:20:04 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 21:20:09 | ButtonPress | Outside Floor 1 Call Down button pressed | Floor 1 | DoorOpen
+2025-11-04 21:20:10 | DoorAction | Doors closed | Floor 2 | Idle
+2025-11-04 21:20:11 | StateChange | State changed from DoorOpen to Idle | Floor 1 | Idle
+2025-11-04 21:20:11 | StateChange | Elevator is idle | Floor 1 | Idle
+2025-11-04 21:20:11 | StateChange | State changed from Idle to DoorOpen | Floor 1 | DoorOpen
+2025-11-04 21:20:11 | DoorAction | Doors opened | Floor 1 | DoorOpen
+2025-11-04 21:20:12 | DoorAction | Doors opened | Floor 1 | DoorOpen
+2025-11-04 21:20:21 | ButtonPress | Outside Floor 2 Call Up button pressed | Floor 2 | DoorOpen
+2025-11-04 21:20:22 | DoorAction | Doors closed | Floor 1 | Idle
+2025-11-04 21:20:23 | StateChange | State changed from DoorOpen to Idle | Floor 2 | Idle
+2025-11-04 21:20:23 | StateChange | Elevator is idle | Floor 2 | Idle
+2025-11-04 21:20:23 | StateChange | State changed from Idle to DoorOpen | Floor 2 | DoorOpen
+2025-11-04 21:20:23 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 21:20:24 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 21:29:15 | Alarm | Alarm button pressed | Floor 2 | DoorOpen
+2025-11-04 21:34:01 | StateChange | Elevator initialized | Floor 1 | Idle
+2025-11-04 21:34:09 | ButtonPress | Outside Floor 2 Call Up button pressed | Floor 2 | Idle
+2025-11-04 21:34:09 | StateChange | State changed from Idle to MovingUp | Floor 1 | MovingUp
+2025-11-04 21:34:09 | Movement | Elevator moving up | Floor 1 | MovingUp
+2025-11-04 21:34:10 | StateChange | State changed from MovingUp to Idle | Floor 2 | Idle
+2025-11-04 21:34:10 | StateChange | Elevator is idle | Floor 2 | Idle
+2025-11-04 21:34:10 | StateChange | State changed from Idle to DoorOpen | Floor 2 | DoorOpen
+2025-11-04 21:34:10 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 21:34:11 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 21:34:16 | ButtonPress | Call Floor 1 button pressed | Floor 2 | DoorOpen
+2025-11-04 21:34:17 | DoorAction | Doors closed | Floor 2 | Idle
+2025-11-04 21:34:18 | StateChange | State changed from DoorOpen to Idle | Floor 1 | Idle
+2025-11-04 21:34:18 | StateChange | Elevator is idle | Floor 1 | Idle
+2025-11-04 21:34:18 | StateChange | State changed from Idle to DoorOpen | Floor 1 | DoorOpen
+2025-11-04 21:34:18 | DoorAction | Doors opened | Floor 1 | DoorOpen
+2025-11-04 21:34:19 | DoorAction | Doors opened | Floor 1 | DoorOpen
+2025-11-04 21:39:10 | StateChange | Elevator initialized | Floor 1 | Idle
+2025-11-04 21:39:22 | ButtonPress | Outside Floor 2 Call Up button pressed | Floor 2 | Idle
+2025-11-04 21:39:22 | StateChange | State changed from Idle to MovingUp | Floor 1 | MovingUp
+2025-11-04 21:39:22 | Movement | Elevator moving up | Floor 1 | MovingUp
+2025-11-04 21:39:24 | StateChange | State changed from MovingUp to Idle | Floor 2 | Idle
+2025-11-04 21:39:24 | StateChange | Elevator is idle | Floor 2 | Idle
+2025-11-04 21:39:24 | StateChange | State changed from Idle to DoorOpen | Floor 2 | DoorOpen
+2025-11-04 21:39:24 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 21:39:24 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 21:39:31 | ButtonPress | Inside Close button pressed | Floor 2 | DoorOpen
+2025-11-04 21:39:31 | StateChange | State changed from DoorOpen to Idle | Floor 2 | Idle
+2025-11-04 21:39:31 | StateChange | Elevator is idle | Floor 2 | Idle
+2025-11-04 21:39:31 | DoorAction | Doors closed | Floor 2 | Idle
+2025-11-04 21:39:36 | ButtonPress | Inside Open button pressed | Floor 2 | Idle
+2025-11-04 21:39:36 | StateChange | State changed from Idle to DoorOpen | Floor 2 | DoorOpen
+2025-11-04 21:39:36 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 21:39:36 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 21:39:39 | ButtonPress | Inside Close button pressed | Floor 2 | DoorOpen
+2025-11-04 21:39:39 | StateChange | State changed from DoorOpen to Idle | Floor 2 | Idle
+2025-11-04 21:39:39 | StateChange | Elevator is idle | Floor 2 | Idle
+2025-11-04 21:39:40 | DoorAction | Doors closed | Floor 2 | Idle
+2025-11-04 21:39:48 | ButtonPress | Outside Floor 1 Call Down button pressed | Floor 1 | Idle
+2025-11-04 21:39:48 | StateChange | State changed from Idle to MovingDown | Floor 2 | MovingDown
+2025-11-04 21:39:48 | Movement | Elevator moving down | Floor 2 | MovingDown
+2025-11-04 21:39:50 | StateChange | State changed from MovingDown to Idle | Floor 1 | Idle
+2025-11-04 21:39:50 | StateChange | Elevator is idle | Floor 1 | Idle
+2025-11-04 21:39:50 | StateChange | State changed from Idle to DoorOpen | Floor 1 | DoorOpen
+2025-11-04 21:39:50 | DoorAction | Doors opened | Floor 1 | DoorOpen
+2025-11-04 21:39:50 | DoorAction | Doors opened | Floor 1 | DoorOpen
+2025-11-04 21:39:54 | ButtonPress | Inside Close button pressed | Floor 1 | DoorOpen
+2025-11-04 21:39:54 | StateChange | State changed from DoorOpen to Idle | Floor 1 | Idle
+2025-11-04 21:39:54 | StateChange | Elevator is idle | Floor 1 | Idle
+2025-11-04 21:39:55 | DoorAction | Doors closed | Floor 1 | Idle
+2025-11-04 21:39:57 | Alarm | Alarm button pressed | Floor 1 | Idle
+2025-11-04 21:42:19 | StateChange | Elevator initialized | Floor 1 | Idle
+2025-11-04 21:42:26 | ButtonPress | Outside Floor 2 Call Up button pressed | Floor 2 | Idle
+2025-11-04 21:42:26 | StateChange | State changed from Idle to MovingUp | Floor 1 | MovingUp
+2025-11-04 21:42:26 | Movement | Elevator moving up | Floor 1 | MovingUp
+2025-11-04 21:42:28 | StateChange | State changed from MovingUp to Idle | Floor 2 | Idle
+2025-11-04 21:42:28 | StateChange | Elevator is idle | Floor 2 | Idle
+2025-11-04 21:42:28 | StateChange | State changed from Idle to DoorOpen | Floor 2 | DoorOpen
+2025-11-04 21:42:28 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 21:42:28 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-04 21:42:30 | ButtonPress | Outside Floor 1 Call Down button pressed | Floor 1 | DoorOpen
+2025-11-04 21:42:31 | DoorAction | Doors closed | Floor 2 | Idle
+2025-11-04 21:42:32 | StateChange | State changed from DoorOpen to Idle | Floor 1 | Idle
+2025-11-04 21:42:32 | StateChange | Elevator is idle | Floor 1 | Idle
+2025-11-04 21:42:32 | StateChange | State changed from Idle to DoorOpen | Floor 1 | DoorOpen
+2025-11-04 21:42:32 | DoorAction | Doors opened | Floor 1 | DoorOpen
+2025-11-04 21:42:33 | DoorAction | Doors opened | Floor 1 | DoorOpen
+2025-11-04 21:42:35 | ButtonPress | Inside Close button pressed | Floor 1 | DoorOpen
+2025-11-04 21:42:35 | StateChange | State changed from DoorOpen to Idle | Floor 1 | Idle
+2025-11-04 21:42:35 | StateChange | Elevator is idle | Floor 1 | Idle
+2025-11-04 21:42:35 | DoorAction | Doors closed | Floor 1 | Idle
+2025-11-05 09:56:34 | StateChange | Elevator initialized | Floor 1 | Idle
+2025-11-05 09:56:41 | ButtonPress | Outside Floor 2 Call Up button pressed | Floor 2 | Idle
+2025-11-05 09:56:41 | StateChange | State changed from Idle to MovingUp | Floor 1 | MovingUp
+2025-11-05 09:56:41 | Movement | Elevator moving up | Floor 1 | MovingUp
+2025-11-05 09:56:43 | StateChange | State changed from MovingUp to Idle | Floor 2 | Idle
+2025-11-05 09:56:43 | StateChange | Elevator is idle | Floor 2 | Idle
+2025-11-05 09:56:43 | StateChange | State changed from Idle to DoorOpen | Floor 2 | DoorOpen
+2025-11-05 09:56:43 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-05 09:56:43 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-05 09:56:46 | ButtonPress | Outside Floor 1 Call Down button pressed | Floor 1 | DoorOpen
+2025-11-05 09:56:47 | DoorAction | Doors closed | Floor 2 | Idle
+2025-11-05 09:56:48 | StateChange | State changed from DoorOpen to Idle | Floor 1 | Idle
+2025-11-05 09:56:48 | StateChange | Elevator is idle | Floor 1 | Idle
+2025-11-05 09:56:48 | StateChange | State changed from Idle to DoorOpen | Floor 1 | DoorOpen
+2025-11-05 09:56:48 | DoorAction | Doors opened | Floor 1 | DoorOpen
+2025-11-05 09:56:49 | DoorAction | Doors opened | Floor 1 | DoorOpen
+2025-11-05 09:56:54 | ButtonPress | Inside Close button pressed | Floor 1 | DoorOpen
+2025-11-05 09:56:54 | StateChange | State changed from DoorOpen to Idle | Floor 1 | Idle
+2025-11-05 09:56:54 | StateChange | Elevator is idle | Floor 1 | Idle
+2025-11-05 09:56:55 | DoorAction | Doors closed | Floor 1 | Idle
+2025-11-05 11:43:00 | StateChange | Elevator initialized | Floor 1 | Idle
+2025-11-05 11:43:09 | ButtonPress | Outside Floor 2 Call Up button pressed | Floor 2 | Idle
+2025-11-05 11:43:09 | StateChange | State changed from Idle to MovingUp | Floor 1 | MovingUp
+2025-11-05 11:43:09 | Movement | Elevator moving up | Floor 1 | MovingUp
+2025-11-05 11:43:10 | StateChange | State changed from MovingUp to Idle | Floor 2 | Idle
+2025-11-05 11:43:10 | StateChange | Elevator is idle | Floor 2 | Idle
+2025-11-05 11:43:10 | StateChange | State changed from Idle to DoorOpen | Floor 2 | DoorOpen
+2025-11-05 11:43:10 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-05 11:43:11 | DoorAction | Doors opened | Floor 2 | DoorOpen
+2025-11-05 11:43:16 | ButtonPress | Inside Close button pressed | Floor 2 | DoorOpen
+2025-11-05 11:43:16 | StateChange | State changed from DoorOpen to Idle | Floor 2 | Idle
+2025-11-05 11:43:16 | StateChange | Elevator is idle | Floor 2 | Idle
+2025-11-05 11:43:17 | DoorAction | Doors closed | Floor 2 | Idle
+2025-11-05 11:43:20 | ButtonPress | Outside Floor 1 Call Down button pressed | Floor 1 | Idle
+2025-11-05 11:43:20 | StateChange | State changed from Idle to MovingDown | Floor 2 | MovingDown
+2025-11-05 11:43:20 | Movement | Elevator moving down | Floor 2 | MovingDown
+2025-11-05 11:43:21 | StateChange | State changed from MovingDown to Idle | Floor 1 | Idle
+2025-11-05 11:43:21 | StateChange | Elevator is idle | Floor 1 | Idle
+2025-11-05 11:43:21 | StateChange | State changed from Idle to DoorOpen | Floor 1 | DoorOpen
+2025-11-05 11:43:21 | DoorAction | Doors opened | Floor 1 | DoorOpen
+2025-11-05 11:43:22 | DoorAction | Doors opened | Floor 1 | DoorOpen
+2025-11-05 12:18:58 | StateChange | Elevator initialized | Floor 1 | Idle
